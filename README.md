@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Ms Excel,power bi,**
 
-- 📫 How to reach me **asheryt0@gmail.com**
+- 📫 How to reach me **asherjoshibu90@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
